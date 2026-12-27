@@ -16,3 +16,12 @@
 - Done: `test/data.test.js` (counts, known values, the 12 memo rates, meta hashes).
 - Output: `node --test test/data.test.js` -> tests 6, pass 6, fail 0
 - Next: API
+
+## Step 3: API
+- Done: `/v1/schemes`, `/v1/rates/{scheme}[?on=]`, `/v1/meta`; unknown parameter 400 on every /v1 route. `/v1/meta` leaves out the source addresses (RBI prohibits links; the plan asks both for meta.json and for no links in answers).
+- Next: API tests
+
+## Step 4: API tests
+- Done: `backend/test/api.test.js` (every example answer and error row in the plan).
+- Output: `npm test` -> tests 19, pass 19, fail 0
+- Next: pages

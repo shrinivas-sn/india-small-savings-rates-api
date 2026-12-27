@@ -5,15 +5,13 @@ const path = require('node:path');
 const express = require('express');
 const cors = require('cors');
 const { rateLimit } = require('express-rate-limit');
-const { ApiError, createLimitationService } = require('./service');
+const { ApiError, createRatesService } = require('./service');
 
 const NAME = 'India Small Savings Rates API';
 const ENDPOINTS = [
   'GET /health',
-  'GET /v1/articles[?division=suits|appeals|applications&limit=&offset=]',
-  'GET /v1/articles/{n}',
-  'GET /v1/search?q=[&limit=]',
-  'GET /v1/deadline?article=&start=YYYY-MM-DD[&sub=]',
+  'GET /v1/schemes',
+  'GET /v1/rates/{scheme}[?on=YYYY-MM-DD]',
   'GET /v1/meta',
 ];
 
@@ -22,7 +20,7 @@ const PAGES = ['/', '/docs', '/playground', '/guides', '/status', '/about'];
 
 function createApp(options = {}) {
   const app = express();
-  const service = options.service ?? createLimitationService(options);
+  const service = options.service ?? createRatesService(options);
   const { meta } = service;
 
   app.set('trust proxy', options.trustProxy ?? 1);
@@ -68,9 +66,6 @@ function createApp(options = {}) {
       meta: {
         ...extraMeta,
         attribution: meta.attribution,
-        source: meta.source_name,
-        source_url: meta.source_url,
-        license: meta.license,
         latest_fetched_at: meta.latest_fetched_at,
       },
     });
@@ -82,7 +77,7 @@ function createApp(options = {}) {
     }
     sendOk(res, {
       name: NAME,
-      description: 'Free, keyless REST API for the 137 articles of the Schedule to India\'s Limitation Act, 1963, with a deadline estimate. Not legal advice.',
+      description: "Free, keyless REST API for India's small savings scheme rates on the dates given in RBI's Handbook table. Selected dates, not every quarter.",
       counts: meta.counts,
       endpoints: ENDPOINTS,
       rate_limit: '100 requests per 15 minutes per IP address on each server instance',
@@ -114,23 +109,33 @@ function createApp(options = {}) {
   const cached = (res) => res.setHeader('Cache-Control', 'public, max-age=0, s-maxage=86400, stale-while-revalidate=604800, stale-if-error=604800');
 
   const routeMap = [
-    ['/articles', (req) => service.listArticles(req.query)],
-    ['/articles/:n', (req) => service.getArticle(req.params.n)],
-    ['/search', (req) => service.search(req.query)],
-    ['/deadline', (req) => service.deadline(req.query)],
+    ['/schemes', () => service.listSchemes(), []],
+    ['/rates/:scheme', (req) => service.schemeRates(req.params.scheme, req.query), ['on']],
   ];
 
-  for (const [route, fn] of routeMap) {
+  function allowOnly(query, names) {
+    const extra = Object.keys(query).filter((k) => !names.includes(k));
+    if (extra.length) {
+      throw new ApiError(400, 'INVALID_PARAM', `Unknown parameter "${extra[0].slice(0, 50)}".`, { valid_parameters: names });
+    }
+  }
+
+  for (const [route, fn, names] of routeMap) {
     v1.get(route, (req, res) => {
+      allowOnly(req.query, names);
       const { data, meta: extra } = fn(req);
       cached(res);
       sendOk(res, data, extra);
     });
   }
 
+  // RBI prohibits links to its site, so the source addresses stay in the repository's records.
+  const { source_url: _url, sources, ...publicMeta } = meta;
+  const publicSources = sources.map(({ url: _u, ...rest }) => rest);
   v1.get('/meta', (req, res) => {
+    allowOnly(req.query, []);
     cached(res);
-    sendOk(res, meta, { count: 1 });
+    sendOk(res, { ...publicMeta, sources: publicSources }, { count: 1 });
   });
 
   v1.use((req, res) => {

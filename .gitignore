@@ -13,3 +13,5 @@ seo/
 
 # official source files are re-downloadable; only extracted data is published
 ingest/source/
+
+.vercel

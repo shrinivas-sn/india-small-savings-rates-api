@@ -1,0 +1,1322 @@
+[
+ {
+  "id": "savings-account",
+  "name": "Post Office Savings Bank Accounts",
+  "date": "2016-04-01",
+  "rate": "4.0",
+  "source": {
+   "table": "Table 108",
+   "row": 4
+  }
+ },
+ {
+  "id": "savings-account",
+  "name": "Post Office Savings Bank Accounts",
+  "date": "2017-04-01",
+  "rate": "4.0",
+  "source": {
+   "table": "Table 108",
+   "row": 4
+  }
+ },
+ {
+  "id": "savings-account",
+  "name": "Post Office Savings Bank Accounts",
+  "date": "2018-04-01",
+  "rate": "4.0",
+  "source": {
+   "table": "Table 108",
+   "row": 4
+  }
+ },
+ {
+  "id": "savings-account",
+  "name": "Post Office Savings Bank Accounts",
+  "date": "2019-04-01",
+  "rate": "4.0",
+  "source": {
+   "table": "Table 108",
+   "row": 4
+  }
+ },
+ {
+  "id": "savings-account",
+  "name": "Post Office Savings Bank Accounts",
+  "date": "2020-04-01",
+  "rate": "4.0",
+  "source": {
+   "table": "Table 108",
+   "row": 4
+  }
+ },
+ {
+  "id": "savings-account",
+  "name": "Post Office Savings Bank Accounts",
+  "date": "2023-04-01",
+  "rate": "4.0",
+  "source": {
+   "table": "Table 108",
+   "row": 4
+  }
+ },
+ {
+  "id": "savings-account",
+  "name": "Post Office Savings Bank Accounts",
+  "date": "2023-07-01",
+  "rate": "4.0",
+  "source": {
+   "table": "Table 108",
+   "row": 4
+  }
+ },
+ {
+  "id": "savings-account",
+  "name": "Post Office Savings Bank Accounts",
+  "date": "2023-10-01",
+  "rate": "4.0",
+  "source": {
+   "table": "Table 108",
+   "row": 4
+  }
+ },
+ {
+  "id": "savings-account",
+  "name": "Post Office Savings Bank Accounts",
+  "date": "2024-01-01",
+  "rate": "4.0",
+  "source": {
+   "table": "Table 108",
+   "row": 4
+  }
+ },
+ {
+  "id": "savings-account",
+  "name": "Post Office Savings Bank Accounts",
+  "date": "2025-07-01",
+  "rate": "4.0",
+  "source": {
+   "table": "Table 108",
+   "row": 4
+  }
+ },
+ {
+  "id": "savings-account",
+  "name": "Post Office Savings Bank Accounts",
+  "date": "2026-07-01",
+  "rate": "4.0",
+  "source": {
+   "table": "Table 108",
+   "row": 4
+  }
+ },
+ {
+  "id": "ppf",
+  "name": "Public Provident Fund 1968",
+  "date": "2016-04-01",
+  "rate": "8.1",
+  "source": {
+   "table": "Table 108",
+   "row": 5
+  }
+ },
+ {
+  "id": "ppf",
+  "name": "Public Provident Fund 1968",
+  "date": "2017-04-01",
+  "rate": "7.9",
+  "source": {
+   "table": "Table 108",
+   "row": 5
+  }
+ },
+ {
+  "id": "ppf",
+  "name": "Public Provident Fund 1968",
+  "date": "2018-04-01",
+  "rate": "7.6",
+  "source": {
+   "table": "Table 108",
+   "row": 5
+  }
+ },
+ {
+  "id": "ppf",
+  "name": "Public Provident Fund 1968",
+  "date": "2019-04-01",
+  "rate": "8.0",
+  "source": {
+   "table": "Table 108",
+   "row": 5
+  }
+ },
+ {
+  "id": "ppf",
+  "name": "Public Provident Fund 1968",
+  "date": "2020-04-01",
+  "rate": "7.1",
+  "source": {
+   "table": "Table 108",
+   "row": 5
+  }
+ },
+ {
+  "id": "ppf",
+  "name": "Public Provident Fund 1968",
+  "date": "2023-04-01",
+  "rate": "7.1",
+  "source": {
+   "table": "Table 108",
+   "row": 5
+  }
+ },
+ {
+  "id": "ppf",
+  "name": "Public Provident Fund 1968",
+  "date": "2023-07-01",
+  "rate": "7.1",
+  "source": {
+   "table": "Table 108",
+   "row": 5
+  }
+ },
+ {
+  "id": "ppf",
+  "name": "Public Provident Fund 1968",
+  "date": "2023-10-01",
+  "rate": "7.1",
+  "source": {
+   "table": "Table 108",
+   "row": 5
+  }
+ },
+ {
+  "id": "ppf",
+  "name": "Public Provident Fund 1968",
+  "date": "2024-01-01",
+  "rate": "7.1",
+  "source": {
+   "table": "Table 108",
+   "row": 5
+  }
+ },
+ {
+  "id": "ppf",
+  "name": "Public Provident Fund 1968",
+  "date": "2025-07-01",
+  "rate": "7.1",
+  "source": {
+   "table": "Table 108",
+   "row": 5
+  }
+ },
+ {
+  "id": "ppf",
+  "name": "Public Provident Fund 1968",
+  "date": "2026-07-01",
+  "rate": "7.1",
+  "source": {
+   "table": "Table 108",
+   "row": 5
+  }
+ },
+ {
+  "id": "time-deposit-1y",
+  "name": "Post Office Time Deposit Account (i) 1 Year",
+  "date": "2016-04-01",
+  "rate": "7.1",
+  "source": {
+   "table": "Table 108",
+   "row": 7
+  }
+ },
+ {
+  "id": "time-deposit-1y",
+  "name": "Post Office Time Deposit Account (i) 1 Year",
+  "date": "2017-04-01",
+  "rate": "6.9",
+  "source": {
+   "table": "Table 108",
+   "row": 7
+  }
+ },
+ {
+  "id": "time-deposit-1y",
+  "name": "Post Office Time Deposit Account (i) 1 Year",
+  "date": "2018-04-01",
+  "rate": "6.6",
+  "source": {
+   "table": "Table 108",
+   "row": 7
+  }
+ },
+ {
+  "id": "time-deposit-1y",
+  "name": "Post Office Time Deposit Account (i) 1 Year",
+  "date": "2019-04-01",
+  "rate": "7.0",
+  "source": {
+   "table": "Table 108",
+   "row": 7
+  }
+ },
+ {
+  "id": "time-deposit-1y",
+  "name": "Post Office Time Deposit Account (i) 1 Year",
+  "date": "2020-04-01",
+  "rate": "5.5",
+  "source": {
+   "table": "Table 108",
+   "row": 7
+  }
+ },
+ {
+  "id": "time-deposit-1y",
+  "name": "Post Office Time Deposit Account (i) 1 Year",
+  "date": "2023-04-01",
+  "rate": "6.8",
+  "source": {
+   "table": "Table 108",
+   "row": 7
+  }
+ },
+ {
+  "id": "time-deposit-1y",
+  "name": "Post Office Time Deposit Account (i) 1 Year",
+  "date": "2023-07-01",
+  "rate": "6.9",
+  "source": {
+   "table": "Table 108",
+   "row": 7
+  }
+ },
+ {
+  "id": "time-deposit-1y",
+  "name": "Post Office Time Deposit Account (i) 1 Year",
+  "date": "2023-10-01",
+  "rate": "6.9",
+  "source": {
+   "table": "Table 108",
+   "row": 7
+  }
+ },
+ {
+  "id": "time-deposit-1y",
+  "name": "Post Office Time Deposit Account (i) 1 Year",
+  "date": "2024-01-01",
+  "rate": "6.9",
+  "source": {
+   "table": "Table 108",
+   "row": 7
+  }
+ },
+ {
+  "id": "time-deposit-1y",
+  "name": "Post Office Time Deposit Account (i) 1 Year",
+  "date": "2025-07-01",
+  "rate": "6.9",
+  "source": {
+   "table": "Table 108",
+   "row": 7
+  }
+ },
+ {
+  "id": "time-deposit-1y",
+  "name": "Post Office Time Deposit Account (i) 1 Year",
+  "date": "2026-07-01",
+  "rate": "6.9",
+  "source": {
+   "table": "Table 108",
+   "row": 7
+  }
+ },
+ {
+  "id": "time-deposit-2y",
+  "name": "Post Office Time Deposit Account (ii) 2 Year",
+  "date": "2016-04-01",
+  "rate": "7.2",
+  "source": {
+   "table": "Table 108",
+   "row": 8
+  }
+ },
+ {
+  "id": "time-deposit-2y",
+  "name": "Post Office Time Deposit Account (ii) 2 Year",
+  "date": "2017-04-01",
+  "rate": "7.0",
+  "source": {
+   "table": "Table 108",
+   "row": 8
+  }
+ },
+ {
+  "id": "time-deposit-2y",
+  "name": "Post Office Time Deposit Account (ii) 2 Year",
+  "date": "2018-04-01",
+  "rate": "6.7",
+  "source": {
+   "table": "Table 108",
+   "row": 8
+  }
+ },
+ {
+  "id": "time-deposit-2y",
+  "name": "Post Office Time Deposit Account (ii) 2 Year",
+  "date": "2019-04-01",
+  "rate": "7.0",
+  "source": {
+   "table": "Table 108",
+   "row": 8
+  }
+ },
+ {
+  "id": "time-deposit-2y",
+  "name": "Post Office Time Deposit Account (ii) 2 Year",
+  "date": "2020-04-01",
+  "rate": "5.5",
+  "source": {
+   "table": "Table 108",
+   "row": 8
+  }
+ },
+ {
+  "id": "time-deposit-2y",
+  "name": "Post Office Time Deposit Account (ii) 2 Year",
+  "date": "2023-04-01",
+  "rate": "6.9",
+  "source": {
+   "table": "Table 108",
+   "row": 8
+  }
+ },
+ {
+  "id": "time-deposit-2y",
+  "name": "Post Office Time Deposit Account (ii) 2 Year",
+  "date": "2023-07-01",
+  "rate": "7.0",
+  "source": {
+   "table": "Table 108",
+   "row": 8
+  }
+ },
+ {
+  "id": "time-deposit-2y",
+  "name": "Post Office Time Deposit Account (ii) 2 Year",
+  "date": "2023-10-01",
+  "rate": "7.0",
+  "source": {
+   "table": "Table 108",
+   "row": 8
+  }
+ },
+ {
+  "id": "time-deposit-2y",
+  "name": "Post Office Time Deposit Account (ii) 2 Year",
+  "date": "2024-01-01",
+  "rate": "7.0",
+  "source": {
+   "table": "Table 108",
+   "row": 8
+  }
+ },
+ {
+  "id": "time-deposit-2y",
+  "name": "Post Office Time Deposit Account (ii) 2 Year",
+  "date": "2025-07-01",
+  "rate": "7.0",
+  "source": {
+   "table": "Table 108",
+   "row": 8
+  }
+ },
+ {
+  "id": "time-deposit-2y",
+  "name": "Post Office Time Deposit Account (ii) 2 Year",
+  "date": "2026-07-01",
+  "rate": "7.0",
+  "source": {
+   "table": "Table 108",
+   "row": 8
+  }
+ },
+ {
+  "id": "time-deposit-3y",
+  "name": "Post Office Time Deposit Account (iii) 3 Year",
+  "date": "2016-04-01",
+  "rate": "7.4",
+  "source": {
+   "table": "Table 108",
+   "row": 9
+  }
+ },
+ {
+  "id": "time-deposit-3y",
+  "name": "Post Office Time Deposit Account (iii) 3 Year",
+  "date": "2017-04-01",
+  "rate": "7.2",
+  "source": {
+   "table": "Table 108",
+   "row": 9
+  }
+ },
+ {
+  "id": "time-deposit-3y",
+  "name": "Post Office Time Deposit Account (iii) 3 Year",
+  "date": "2018-04-01",
+  "rate": "6.9",
+  "source": {
+   "table": "Table 108",
+   "row": 9
+  }
+ },
+ {
+  "id": "time-deposit-3y",
+  "name": "Post Office Time Deposit Account (iii) 3 Year",
+  "date": "2019-04-01",
+  "rate": "7.0",
+  "source": {
+   "table": "Table 108",
+   "row": 9
+  }
+ },
+ {
+  "id": "time-deposit-3y",
+  "name": "Post Office Time Deposit Account (iii) 3 Year",
+  "date": "2020-04-01",
+  "rate": "5.5",
+  "source": {
+   "table": "Table 108",
+   "row": 9
+  }
+ },
+ {
+  "id": "time-deposit-3y",
+  "name": "Post Office Time Deposit Account (iii) 3 Year",
+  "date": "2023-04-01",
+  "rate": "7.0",
+  "source": {
+   "table": "Table 108",
+   "row": 9
+  }
+ },
+ {
+  "id": "time-deposit-3y",
+  "name": "Post Office Time Deposit Account (iii) 3 Year",
+  "date": "2023-07-01",
+  "rate": "7.0",
+  "source": {
+   "table": "Table 108",
+   "row": 9
+  }
+ },
+ {
+  "id": "time-deposit-3y",
+  "name": "Post Office Time Deposit Account (iii) 3 Year",
+  "date": "2023-10-01",
+  "rate": "7.0",
+  "source": {
+   "table": "Table 108",
+   "row": 9
+  }
+ },
+ {
+  "id": "time-deposit-3y",
+  "name": "Post Office Time Deposit Account (iii) 3 Year",
+  "date": "2024-01-01",
+  "rate": "7.1",
+  "source": {
+   "table": "Table 108",
+   "row": 9
+  }
+ },
+ {
+  "id": "time-deposit-3y",
+  "name": "Post Office Time Deposit Account (iii) 3 Year",
+  "date": "2025-07-01",
+  "rate": "7.1",
+  "source": {
+   "table": "Table 108",
+   "row": 9
+  }
+ },
+ {
+  "id": "time-deposit-3y",
+  "name": "Post Office Time Deposit Account (iii) 3 Year",
+  "date": "2026-07-01",
+  "rate": "7.1",
+  "source": {
+   "table": "Table 108",
+   "row": 9
+  }
+ },
+ {
+  "id": "time-deposit-5y",
+  "name": "Post Office Time Deposit Account (iv) 5 Year",
+  "date": "2016-04-01",
+  "rate": "7.9",
+  "source": {
+   "table": "Table 108",
+   "row": 10
+  }
+ },
+ {
+  "id": "time-deposit-5y",
+  "name": "Post Office Time Deposit Account (iv) 5 Year",
+  "date": "2017-04-01",
+  "rate": "7.7",
+  "source": {
+   "table": "Table 108",
+   "row": 10
+  }
+ },
+ {
+  "id": "time-deposit-5y",
+  "name": "Post Office Time Deposit Account (iv) 5 Year",
+  "date": "2018-04-01",
+  "rate": "7.4",
+  "source": {
+   "table": "Table 108",
+   "row": 10
+  }
+ },
+ {
+  "id": "time-deposit-5y",
+  "name": "Post Office Time Deposit Account (iv) 5 Year",
+  "date": "2019-04-01",
+  "rate": "7.8",
+  "source": {
+   "table": "Table 108",
+   "row": 10
+  }
+ },
+ {
+  "id": "time-deposit-5y",
+  "name": "Post Office Time Deposit Account (iv) 5 Year",
+  "date": "2020-04-01",
+  "rate": "6.7",
+  "source": {
+   "table": "Table 108",
+   "row": 10
+  }
+ },
+ {
+  "id": "time-deposit-5y",
+  "name": "Post Office Time Deposit Account (iv) 5 Year",
+  "date": "2023-04-01",
+  "rate": "7.5",
+  "source": {
+   "table": "Table 108",
+   "row": 10
+  }
+ },
+ {
+  "id": "time-deposit-5y",
+  "name": "Post Office Time Deposit Account (iv) 5 Year",
+  "date": "2023-07-01",
+  "rate": "7.5",
+  "source": {
+   "table": "Table 108",
+   "row": 10
+  }
+ },
+ {
+  "id": "time-deposit-5y",
+  "name": "Post Office Time Deposit Account (iv) 5 Year",
+  "date": "2023-10-01",
+  "rate": "7.5",
+  "source": {
+   "table": "Table 108",
+   "row": 10
+  }
+ },
+ {
+  "id": "time-deposit-5y",
+  "name": "Post Office Time Deposit Account (iv) 5 Year",
+  "date": "2024-01-01",
+  "rate": "7.5",
+  "source": {
+   "table": "Table 108",
+   "row": 10
+  }
+ },
+ {
+  "id": "time-deposit-5y",
+  "name": "Post Office Time Deposit Account (iv) 5 Year",
+  "date": "2025-07-01",
+  "rate": "7.5",
+  "source": {
+   "table": "Table 108",
+   "row": 10
+  }
+ },
+ {
+  "id": "time-deposit-5y",
+  "name": "Post Office Time Deposit Account (iv) 5 Year",
+  "date": "2026-07-01",
+  "rate": "7.5",
+  "source": {
+   "table": "Table 108",
+   "row": 10
+  }
+ },
+ {
+  "id": "recurring-deposit",
+  "name": "Post Office Recurring Deposit Account",
+  "date": "2016-04-01",
+  "rate": "7.4",
+  "source": {
+   "table": "Table 108",
+   "row": 11
+  }
+ },
+ {
+  "id": "recurring-deposit",
+  "name": "Post Office Recurring Deposit Account",
+  "date": "2017-04-01",
+  "rate": "7.2",
+  "source": {
+   "table": "Table 108",
+   "row": 11
+  }
+ },
+ {
+  "id": "recurring-deposit",
+  "name": "Post Office Recurring Deposit Account",
+  "date": "2018-04-01",
+  "rate": "6.9",
+  "source": {
+   "table": "Table 108",
+   "row": 11
+  }
+ },
+ {
+  "id": "recurring-deposit",
+  "name": "Post Office Recurring Deposit Account",
+  "date": "2019-04-01",
+  "rate": "7.3",
+  "source": {
+   "table": "Table 108",
+   "row": 11
+  }
+ },
+ {
+  "id": "recurring-deposit",
+  "name": "Post Office Recurring Deposit Account",
+  "date": "2020-04-01",
+  "rate": "5.8",
+  "source": {
+   "table": "Table 108",
+   "row": 11
+  }
+ },
+ {
+  "id": "recurring-deposit",
+  "name": "Post Office Recurring Deposit Account",
+  "date": "2023-04-01",
+  "rate": "6.2",
+  "source": {
+   "table": "Table 108",
+   "row": 11
+  }
+ },
+ {
+  "id": "recurring-deposit",
+  "name": "Post Office Recurring Deposit Account",
+  "date": "2023-07-01",
+  "rate": "6.5",
+  "source": {
+   "table": "Table 108",
+   "row": 11
+  }
+ },
+ {
+  "id": "recurring-deposit",
+  "name": "Post Office Recurring Deposit Account",
+  "date": "2023-10-01",
+  "rate": "6.7",
+  "source": {
+   "table": "Table 108",
+   "row": 11
+  }
+ },
+ {
+  "id": "recurring-deposit",
+  "name": "Post Office Recurring Deposit Account",
+  "date": "2024-01-01",
+  "rate": "6.7",
+  "source": {
+   "table": "Table 108",
+   "row": 11
+  }
+ },
+ {
+  "id": "recurring-deposit",
+  "name": "Post Office Recurring Deposit Account",
+  "date": "2025-07-01",
+  "rate": "6.7",
+  "source": {
+   "table": "Table 108",
+   "row": 11
+  }
+ },
+ {
+  "id": "recurring-deposit",
+  "name": "Post Office Recurring Deposit Account",
+  "date": "2026-07-01",
+  "rate": "6.7",
+  "source": {
+   "table": "Table 108",
+   "row": 11
+  }
+ },
+ {
+  "id": "monthly-income",
+  "name": "Post Office Monthly Income Scheme",
+  "date": "2016-04-01",
+  "rate": "7.8",
+  "source": {
+   "table": "Table 108",
+   "row": 13
+  }
+ },
+ {
+  "id": "monthly-income",
+  "name": "Post Office Monthly Income Scheme",
+  "date": "2017-04-01",
+  "rate": "7.6",
+  "source": {
+   "table": "Table 108",
+   "row": 13
+  }
+ },
+ {
+  "id": "monthly-income",
+  "name": "Post Office Monthly Income Scheme",
+  "date": "2018-04-01",
+  "rate": "7.3",
+  "source": {
+   "table": "Table 108",
+   "row": 13
+  }
+ },
+ {
+  "id": "monthly-income",
+  "name": "Post Office Monthly Income Scheme",
+  "date": "2019-04-01",
+  "rate": "7.7",
+  "source": {
+   "table": "Table 108",
+   "row": 13
+  }
+ },
+ {
+  "id": "monthly-income",
+  "name": "Post Office Monthly Income Scheme",
+  "date": "2020-04-01",
+  "rate": "6.6",
+  "source": {
+   "table": "Table 108",
+   "row": 13
+  }
+ },
+ {
+  "id": "monthly-income",
+  "name": "Post Office Monthly Income Scheme",
+  "date": "2023-04-01",
+  "rate": "7.4",
+  "source": {
+   "table": "Table 108",
+   "row": 13
+  }
+ },
+ {
+  "id": "monthly-income",
+  "name": "Post Office Monthly Income Scheme",
+  "date": "2023-07-01",
+  "rate": "7.4",
+  "source": {
+   "table": "Table 108",
+   "row": 13
+  }
+ },
+ {
+  "id": "monthly-income",
+  "name": "Post Office Monthly Income Scheme",
+  "date": "2023-10-01",
+  "rate": "7.4",
+  "source": {
+   "table": "Table 108",
+   "row": 13
+  }
+ },
+ {
+  "id": "monthly-income",
+  "name": "Post Office Monthly Income Scheme",
+  "date": "2024-01-01",
+  "rate": "7.4",
+  "source": {
+   "table": "Table 108",
+   "row": 13
+  }
+ },
+ {
+  "id": "monthly-income",
+  "name": "Post Office Monthly Income Scheme",
+  "date": "2025-07-01",
+  "rate": "7.4",
+  "source": {
+   "table": "Table 108",
+   "row": 13
+  }
+ },
+ {
+  "id": "monthly-income",
+  "name": "Post Office Monthly Income Scheme",
+  "date": "2026-07-01",
+  "rate": "7.4",
+  "source": {
+   "table": "Table 108",
+   "row": 13
+  }
+ },
+ {
+  "id": "nsc",
+  "name": "NSC VIII issue (For 5 years)",
+  "date": "2016-04-01",
+  "rate": "8.1",
+  "source": {
+   "table": "Table 108",
+   "row": 14
+  }
+ },
+ {
+  "id": "nsc",
+  "name": "NSC VIII issue (For 5 years)",
+  "date": "2017-04-01",
+  "rate": "7.9",
+  "source": {
+   "table": "Table 108",
+   "row": 14
+  }
+ },
+ {
+  "id": "nsc",
+  "name": "NSC VIII issue (For 5 years)",
+  "date": "2018-04-01",
+  "rate": "7.6",
+  "source": {
+   "table": "Table 108",
+   "row": 14
+  }
+ },
+ {
+  "id": "nsc",
+  "name": "NSC VIII issue (For 5 years)",
+  "date": "2019-04-01",
+  "rate": "8.0",
+  "source": {
+   "table": "Table 108",
+   "row": 14
+  }
+ },
+ {
+  "id": "nsc",
+  "name": "NSC VIII issue (For 5 years)",
+  "date": "2020-04-01",
+  "rate": "6.8",
+  "source": {
+   "table": "Table 108",
+   "row": 14
+  }
+ },
+ {
+  "id": "nsc",
+  "name": "NSC VIII issue (For 5 years)",
+  "date": "2023-04-01",
+  "rate": "7.7",
+  "source": {
+   "table": "Table 108",
+   "row": 14
+  }
+ },
+ {
+  "id": "nsc",
+  "name": "NSC VIII issue (For 5 years)",
+  "date": "2023-07-01",
+  "rate": "7.7",
+  "source": {
+   "table": "Table 108",
+   "row": 14
+  }
+ },
+ {
+  "id": "nsc",
+  "name": "NSC VIII issue (For 5 years)",
+  "date": "2023-10-01",
+  "rate": "7.7",
+  "source": {
+   "table": "Table 108",
+   "row": 14
+  }
+ },
+ {
+  "id": "nsc",
+  "name": "NSC VIII issue (For 5 years)",
+  "date": "2024-01-01",
+  "rate": "7.7",
+  "source": {
+   "table": "Table 108",
+   "row": 14
+  }
+ },
+ {
+  "id": "nsc",
+  "name": "NSC VIII issue (For 5 years)",
+  "date": "2025-07-01",
+  "rate": "7.7",
+  "source": {
+   "table": "Table 108",
+   "row": 14
+  }
+ },
+ {
+  "id": "nsc",
+  "name": "NSC VIII issue (For 5 years)",
+  "date": "2026-07-01",
+  "rate": "7.7",
+  "source": {
+   "table": "Table 108",
+   "row": 14
+  }
+ },
+ {
+  "id": "kvp",
+  "name": "Kisan Vikas Patra*",
+  "date": "2016-04-01",
+  "rate": "7.8",
+  "source": {
+   "table": "Table 108",
+   "row": 17
+  }
+ },
+ {
+  "id": "kvp",
+  "name": "Kisan Vikas Patra*",
+  "date": "2017-04-01",
+  "rate": "7.6",
+  "source": {
+   "table": "Table 108",
+   "row": 17
+  }
+ },
+ {
+  "id": "kvp",
+  "name": "Kisan Vikas Patra*",
+  "date": "2018-04-01",
+  "rate": "7.3",
+  "source": {
+   "table": "Table 108",
+   "row": 17
+  }
+ },
+ {
+  "id": "kvp",
+  "name": "Kisan Vikas Patra*",
+  "date": "2019-04-01",
+  "rate": "7.7",
+  "source": {
+   "table": "Table 108",
+   "row": 17
+  }
+ },
+ {
+  "id": "kvp",
+  "name": "Kisan Vikas Patra*",
+  "date": "2020-04-01",
+  "rate": "6.9",
+  "source": {
+   "table": "Table 108",
+   "row": 17
+  }
+ },
+ {
+  "id": "kvp",
+  "name": "Kisan Vikas Patra*",
+  "date": "2023-04-01",
+  "rate": "7.5",
+  "source": {
+   "table": "Table 108",
+   "row": 17
+  }
+ },
+ {
+  "id": "kvp",
+  "name": "Kisan Vikas Patra*",
+  "date": "2023-07-01",
+  "rate": "7.5",
+  "source": {
+   "table": "Table 108",
+   "row": 17
+  }
+ },
+ {
+  "id": "kvp",
+  "name": "Kisan Vikas Patra*",
+  "date": "2023-10-01",
+  "rate": "7.5",
+  "source": {
+   "table": "Table 108",
+   "row": 17
+  }
+ },
+ {
+  "id": "kvp",
+  "name": "Kisan Vikas Patra*",
+  "date": "2024-01-01",
+  "rate": "7.5",
+  "source": {
+   "table": "Table 108",
+   "row": 17
+  }
+ },
+ {
+  "id": "kvp",
+  "name": "Kisan Vikas Patra*",
+  "date": "2025-07-01",
+  "rate": "7.5",
+  "source": {
+   "table": "Table 108",
+   "row": 17
+  }
+ },
+ {
+  "id": "kvp",
+  "name": "Kisan Vikas Patra*",
+  "date": "2026-07-01",
+  "rate": "7.5",
+  "source": {
+   "table": "Table 108",
+   "row": 17
+  }
+ },
+ {
+  "id": "scss",
+  "name": "Senior Citizens Saving Scheme",
+  "date": "2016-04-01",
+  "rate": "8.6",
+  "source": {
+   "table": "Table 108",
+   "row": 18
+  }
+ },
+ {
+  "id": "scss",
+  "name": "Senior Citizens Saving Scheme",
+  "date": "2017-04-01",
+  "rate": "8.4",
+  "source": {
+   "table": "Table 108",
+   "row": 18
+  }
+ },
+ {
+  "id": "scss",
+  "name": "Senior Citizens Saving Scheme",
+  "date": "2018-04-01",
+  "rate": "8.3",
+  "source": {
+   "table": "Table 108",
+   "row": 18
+  }
+ },
+ {
+  "id": "scss",
+  "name": "Senior Citizens Saving Scheme",
+  "date": "2019-04-01",
+  "rate": "8.7",
+  "source": {
+   "table": "Table 108",
+   "row": 18
+  }
+ },
+ {
+  "id": "scss",
+  "name": "Senior Citizens Saving Scheme",
+  "date": "2020-04-01",
+  "rate": "7.4",
+  "source": {
+   "table": "Table 108",
+   "row": 18
+  }
+ },
+ {
+  "id": "scss",
+  "name": "Senior Citizens Saving Scheme",
+  "date": "2023-04-01",
+  "rate": "8.2",
+  "source": {
+   "table": "Table 108",
+   "row": 18
+  }
+ },
+ {
+  "id": "scss",
+  "name": "Senior Citizens Saving Scheme",
+  "date": "2023-07-01",
+  "rate": "8.2",
+  "source": {
+   "table": "Table 108",
+   "row": 18
+  }
+ },
+ {
+  "id": "scss",
+  "name": "Senior Citizens Saving Scheme",
+  "date": "2023-10-01",
+  "rate": "8.2",
+  "source": {
+   "table": "Table 108",
+   "row": 18
+  }
+ },
+ {
+  "id": "scss",
+  "name": "Senior Citizens Saving Scheme",
+  "date": "2024-01-01",
+  "rate": "8.2",
+  "source": {
+   "table": "Table 108",
+   "row": 18
+  }
+ },
+ {
+  "id": "scss",
+  "name": "Senior Citizens Saving Scheme",
+  "date": "2025-07-01",
+  "rate": "8.2",
+  "source": {
+   "table": "Table 108",
+   "row": 18
+  }
+ },
+ {
+  "id": "scss",
+  "name": "Senior Citizens Saving Scheme",
+  "date": "2026-07-01",
+  "rate": "8.2",
+  "source": {
+   "table": "Table 108",
+   "row": 18
+  }
+ },
+ {
+  "id": "ssy",
+  "name": "Sukanya Samriddhi Accounts",
+  "date": "2016-04-01",
+  "rate": "8.6",
+  "source": {
+   "table": "Table 108",
+   "row": 19
+  }
+ },
+ {
+  "id": "ssy",
+  "name": "Sukanya Samriddhi Accounts",
+  "date": "2017-04-01",
+  "rate": "8.4",
+  "source": {
+   "table": "Table 108",
+   "row": 19
+  }
+ },
+ {
+  "id": "ssy",
+  "name": "Sukanya Samriddhi Accounts",
+  "date": "2018-04-01",
+  "rate": "8.1",
+  "source": {
+   "table": "Table 108",
+   "row": 19
+  }
+ },
+ {
+  "id": "ssy",
+  "name": "Sukanya Samriddhi Accounts",
+  "date": "2019-04-01",
+  "rate": "8.5",
+  "source": {
+   "table": "Table 108",
+   "row": 19
+  }
+ },
+ {
+  "id": "ssy",
+  "name": "Sukanya Samriddhi Accounts",
+  "date": "2020-04-01",
+  "rate": "7.6",
+  "source": {
+   "table": "Table 108",
+   "row": 19
+  }
+ },
+ {
+  "id": "ssy",
+  "name": "Sukanya Samriddhi Accounts",
+  "date": "2023-04-01",
+  "rate": "8.0",
+  "source": {
+   "table": "Table 108",
+   "row": 19
+  }
+ },
+ {
+  "id": "ssy",
+  "name": "Sukanya Samriddhi Accounts",
+  "date": "2023-07-01",
+  "rate": "8.0",
+  "source": {
+   "table": "Table 108",
+   "row": 19
+  }
+ },
+ {
+  "id": "ssy",
+  "name": "Sukanya Samriddhi Accounts",
+  "date": "2023-10-01",
+  "rate": "8.0",
+  "source": {
+   "table": "Table 108",
+   "row": 19
+  }
+ },
+ {
+  "id": "ssy",
+  "name": "Sukanya Samriddhi Accounts",
+  "date": "2024-01-01",
+  "rate": "8.2",
+  "source": {
+   "table": "Table 108",
+   "row": 19
+  }
+ },
+ {
+  "id": "ssy",
+  "name": "Sukanya Samriddhi Accounts",
+  "date": "2025-07-01",
+  "rate": "8.2",
+  "source": {
+   "table": "Table 108",
+   "row": 19
+  }
+ },
+ {
+  "id": "ssy",
+  "name": "Sukanya Samriddhi Accounts",
+  "date": "2026-07-01",
+  "rate": "8.2",
+  "source": {
+   "table": "Table 108",
+   "row": 19
+  }
+ }
+]

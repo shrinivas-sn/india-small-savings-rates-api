@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "commonjs",
-  "description": "Free, keyless REST API for the time limits to file suits, appeals and applications in India, from the Schedule of the Limitation Act 1963.",
+  "description": "Small savings scheme rates on the dates in RBI's table",
   "scripts": {
     "ingest": "node ingest/build-data.mjs",
     "test": "node --test \"test/*.test.js\" \"backend/test/*.test.js\"",

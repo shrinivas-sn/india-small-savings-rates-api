@@ -1,0 +1,58 @@
+{
+  "attribution": "Reserve Bank of India, Handbook of Statistics, Table 108 (31/07/2026)",
+  "source_name": "Reserve Bank of India, Handbook of Statistics on Indian Economy, Table 108: Small Savings Schemes (31/07/2026)",
+  "source_url": "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=23933",
+  "license": "RBI material, reproduced accurately with acknowledgement under the RBI website disclaimer",
+  "latest_fetched_at": "2026-12-26",
+  "caveats": [
+    "RBI's table gives selected dates, not every quarter. A rate is never carried to another date.",
+    "The last date in the table is 1 July 2026. It is the latest in the table, not a statement of today's rate.",
+    "Rates for October to December 2026 are not in this data.",
+    "RBI's table does not state compounding or how often interest is paid.",
+    "The table footnote says the Kisan Vikas Patra row pertains to Kisan Vikas Patra 2014."
+  ],
+  "table_notes": {
+    "kvp": "Pertains to Kisan Vikas Patra 2014."
+  },
+  "counts": {
+    "schemes": 12,
+    "dates": 11,
+    "rates": 132
+  },
+  "dates": [
+    "2016-04-01",
+    "2017-04-01",
+    "2018-04-01",
+    "2019-04-01",
+    "2020-04-01",
+    "2023-04-01",
+    "2023-07-01",
+    "2023-10-01",
+    "2024-01-01",
+    "2025-07-01",
+    "2026-07-01"
+  ],
+  "sources": [
+    {
+      "file": "source-table-108.html",
+      "url": "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=23933",
+      "date": "2026-12-26",
+      "sha256": "572969c4fd7d95f0e54ea2433c4b1da9a03a7ebe4fc6592b0521fa3e1971e9f2",
+      "note": "Saved copy of the table page"
+    },
+    {
+      "file": "rates.json",
+      "url": "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=23933",
+      "date": "2026-12-26",
+      "sha256": "abededf676bbc7cc92845aadf155c59f2f1b30c977ee754d9ba47763ea15a0d4",
+      "note": "Rates read from the saved page, compared again at build time"
+    },
+    {
+      "file": "dea-om-2023-03-31.pdf",
+      "url": "https://dea.gov.in/files/budget_division_documents/RoI_Q12023_24_0.pdf",
+      "date": "2026-12-27",
+      "sha256": "eec559e494836b0c5a8c337fc8bb27ad82d3dc518957335312abcc859f990d2b",
+      "note": "Department of Economic Affairs memo of 31/03/2023. Used only to check the 1 April 2023 rates; no value is served from it."
+    }
+  ]
+}

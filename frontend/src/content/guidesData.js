@@ -2,7 +2,7 @@ export const GUIDES = [
   {
     id: 'ppf-interest-rate-api',
     title: 'How do I get the PPF interest rate from an API?',
-    summary: "Call /v1/rates/ppf. It returns the PPF rate on each date in RBI's Handbook table, the latest being 7.1 per cent since 1 July 2026. No key is needed.",
+    summary: "Call /v1/rates/ppf. It returns the PPF rate on each date in RBI's Handbook table, the latest in the table being 7.1 per cent on 1 July 2026. No key is needed.",
     date: '2026-12-27',
     modified: '2026-12-27',
     sections: [

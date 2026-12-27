@@ -1,0 +1,60 @@
+{
+  "manifest_version": 1,
+  "slug": "india-limitation-periods",
+  "name": "India Small Savings Rates API",
+  "one_liner": "Free, keyless REST API for the 137 articles of India's Limitation Act, 1963, with search and a deadline estimate.",
+  "category": "Government",
+  "repo": "https://github.com/shrinivas-sn/india-small-savings-rates-api",
+  "source": {
+    "name": "The Limitation Act, 1963, Schedule (High Court of Tripura copy)",
+    "url": "https://www.thc.nic.in/Central%20Governmental%20Acts/Limitation%20Act,%202019.pdf",
+    "license": "Act of Parliament, reproduced with original commentary under section 52(1)(q)(ii) of the Copyright Act, 1957."
+  },
+  "not_provided": [
+    "The text of sections 1 to 32 of the Act (only the Schedule is served)",
+    "State amendments, including the Andhra Pradesh Land Titling Act, 2022 (repealed in 2024)",
+    "Periods set by special or local laws",
+    "Court holidays and vacations",
+    "Case law on when time starts",
+    "Verification against an official consolidated text for amendments after 2019 (none was found in web searches)"
+  ],
+  "stack": { "runtime": "node22", "backend": "express5", "frontend": "react18-vite5", "storage": "committed-json" },
+  "deploy": {
+    "portal_url": "https://india-small-savings-rates-api.vercel.app",
+    "api_base_url": "https://india-small-savings-rates-api.vercel.app",
+    "health_path": "/health",
+    "warmup_path": "/v1/meta"
+  },
+  "routes": [
+    { "path": "/", "base": "portal", "kind": "page" },
+    { "path": "/docs", "base": "portal", "kind": "page" },
+    { "path": "/playground", "base": "portal", "kind": "page" },
+    { "path": "/guides", "base": "portal", "kind": "page" },
+    { "path": "/status", "base": "portal", "kind": "page" },
+    { "path": "/about", "base": "portal", "kind": "page" },
+    { "path": "/v1/articles", "base": "api", "kind": "api" },
+    { "path": "/v1/articles/116", "base": "api", "kind": "api" },
+    { "path": "/v1/search?q=money+lent", "base": "api", "kind": "api" },
+    { "path": "/v1/deadline?article=54&start=2025-03-10", "base": "api", "kind": "api" },
+    { "path": "/v1/meta", "base": "api", "kind": "api" },
+    { "path": "/health", "base": "api", "kind": "api" }
+  ],
+  "submission": {
+    "terms": ["limitation act", "limitation period", "Indian law", "legal deadline"],
+    "targets": [
+      {
+        "repo": "public-apis/public-apis",
+        "row": {
+          "title": "India Limitation Periods",
+          "url": "https://india-small-savings-rates-api.vercel.app/docs",
+          "description": "Periods and start events from the Schedule to India's Limitation Act, 1963",
+          "category": "Government",
+          "auth": "No",
+          "https": "Yes",
+          "cors": "Yes"
+        },
+        "pr": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+export const API_ENDPOINTS = [
+  {
+    id: 'deadline',
+    method: 'GET',
+    path: '/v1/deadline',
+    summary: 'Estimate the last day to file: the start day is excluded and the Schedule period is added. Returns warnings. Not legal advice.',
+    query: 'article (1 to 137), start (YYYY-MM-DD, the event in time_begins), sub (for articles with parts, e.g. a or b(ii))',
+    params: ['article', 'start', 'sub'],
+    example: '/v1/deadline?article=54&start=2025-03-10',
+  },
+  {
+    id: 'search',
+    method: 'GET',
+    path: '/v1/search',
+    summary: 'Find articles by English words in the Act text or our plain-language notes. All words must match.',
+    query: 'q (required, 2 to 100 characters), limit (1 to 50, default 20)',
+    params: ['q', 'limit'],
+    example: '/v1/search?q=money+lent',
+  },
+  {
+    id: 'article',
+    method: 'GET',
+    path: '/v1/articles/{n}',
+    summary: 'One article of the Schedule with each period, when time starts, our plain note, amendments and the source page.',
+    query: 'n in the path (1 to 137)',
+    params: ['n'],
+    example: '/v1/articles/116',
+  },
+  {
+    id: 'articles',
+    method: 'GET',
+    path: '/v1/articles',
+    summary: 'List articles, optionally for one division, with paging.',
+    query: 'division (suits, appeals or applications), limit (1 to 200, default 50), offset',
+    params: ['division', 'limit', 'offset'],
+    example: '/v1/articles?division=appeals',
+  },
+  {
+    id: 'meta',
+    method: 'GET',
+    path: '/v1/meta',
+    summary: 'Source file, its SHA-256, licence, counts and caveats.',
+    query: 'none',
+    params: [],
+    example: '/v1/meta',
+  },
+];
+
+export const ERROR_CODES = [
+  ['400', 'INVALID_PARAM', 'Missing, repeated, too long or malformed parameter, or invalid URL encoding.'],
+  ['404', 'UNKNOWN_ARTICLE', 'Not an article number from 1 to 137.'],
+  ['404', 'UNKNOWN_SUB', 'The article has no such part; the response lists the valid ones.'],
+  ['404', 'UNKNOWN_DIVISION', 'Division is not suits, appeals or applications.'],
+  ['404', 'NOT_FOUND', 'Unknown API endpoint or page.'],
+  ['429', 'RATE_LIMITED', 'More than 100 requests per 15 minutes from one IP on a server instance.'],
+];

@@ -1,0 +1,209 @@
+{
+  "meta": {
+    "attribution": "The Limitation Act, 1963 (Act 36 of 1963), from the copy published by the High Court of Tripura. Plain-language notes are original to this project.",
+    "source_name": "The Limitation Act, 1963, Schedule (High Court of Tripura copy)",
+    "source_url": "https://www.thc.nic.in/Central%20Governmental%20Acts/Limitation%20Act,%202019.pdf",
+    "license": "Act of Parliament, reproduced with original commentary under section 52(1)(q)(ii) of the Copyright Act, 1957.",
+    "latest_fetched_at": "2026-12-26",
+    "caveats": [
+      "Only the Schedule is served, not the sections of the Act.",
+      "State amendments are not included.",
+      "Special and local laws often set their own periods (section 29(2)).",
+      "No central amendment to the Schedule after 2019 was found in web searches; this was not checked against an official consolidated text.",
+      "Deadlines are estimates and are not legal advice."
+    ],
+    "counts": {
+      "articles": 137,
+      "entries": 152
+    },
+    "sources": [
+      {
+        "file": "limitation-act-1963-tripura-high-court-copy.pdf",
+        "url": "https://www.thc.nic.in/Central%20Governmental%20Acts/Limitation%20Act,%202019.pdf",
+        "date": "2026-12-26",
+        "sha256": "508feabba1a8039d2d30fd74ddfec2155d912c44c63f988947f95e0a5a92176c"
+      },
+      {
+        "file": "lim.txt",
+        "url": "https://www.thc.nic.in/Central%20Governmental%20Acts/Limitation%20Act,%202019.pdf",
+        "date": "2026-12-26",
+        "sha256": "554dbdc397b25b8b4f96b68d857fe1cb636ed68de29102360c006297d4395ac0",
+        "note": "pdftotext -raw of the PDF above"
+      }
+    ]
+  },
+  "common": [
+    {
+      "ref": "19",
+      "note": "Recovering money that was lent.",
+      "period": "Three years",
+      "from": "When the loan is made."
+    },
+    {
+      "ref": "22",
+      "note": "Recovering a deposit repayable on demand, including a bank balance. The count starts with the demand.",
+      "period": "Three years",
+      "from": "When the demand is made."
+    },
+    {
+      "ref": "52",
+      "note": "Recovering unpaid rent.",
+      "period": "Three years",
+      "from": "When the arrears become due."
+    },
+    {
+      "ref": "54",
+      "note": "Asking a court to make the other side carry out a contract. The count starts on the agreed date, or if none, when you learn they refuse.",
+      "period": "Three years",
+      "from": "The date fixed for the performance, or, if no such date is fixed, when the plaintiff has notice that performance is refused."
+    },
+    {
+      "ref": "55",
+      "note": "Damages for breach of a contract not covered by a more specific article.",
+      "period": "Three years",
+      "from": "When the contract is broken or (where there are successive breaches) when the breach in respect of which the suit is instituted occurs or (where the breach is continuing) when it ceases."
+    },
+    {
+      "ref": "65",
+      "note": "Getting possession of land or a building on the strength of ownership. The count starts when the other side's possession becomes hostile to you.",
+      "period": "Twelve years",
+      "from": "When the possession of the defendant becomes adverse to the plaintiff."
+    },
+    {
+      "ref": "75",
+      "note": "Damages for written or published defamation.",
+      "period": "One year",
+      "from": "When the libel is published."
+    },
+    {
+      "ref": "113",
+      "note": "The fallback for any suit that no other article covers.",
+      "period": "Three years",
+      "from": "When the right to sue accrues."
+    },
+    {
+      "ref": "116(a)",
+      "note": "A civil appeal to a High Court.",
+      "period": "Ninety days",
+      "from": "The date of the decree or order."
+    },
+    {
+      "ref": "116(b)",
+      "note": "A civil appeal to a court below the High Court.",
+      "period": "Thirty days",
+      "from": "The date of the decree or order."
+    },
+    {
+      "ref": "136",
+      "note": "Executing any other civil court decree or order.",
+      "period": "Twelve years",
+      "from": "When the decree or order becomes enforceable or where the decree or any subsequent order directs any payment of money or the delivery of any property to be made at a certain date or at recurring periods, when default in making the payment or delivery in respect of which execution is sought, takes place."
+    },
+    {
+      "ref": "137",
+      "note": "The fallback for any application that no other article in this Division covers.",
+      "period": "Three years",
+      "from": "When the right to apply accrues."
+    }
+  ],
+  "parts": [
+    {
+      "division": "suits",
+      "part": "Suits relating to accounts",
+      "from": 1,
+      "to": 5
+    },
+    {
+      "division": "suits",
+      "part": "Suits relating to contracts",
+      "from": 6,
+      "to": 55
+    },
+    {
+      "division": "suits",
+      "part": "Suits relating to declarations",
+      "from": 56,
+      "to": 58
+    },
+    {
+      "division": "suits",
+      "part": "Suits relating to decrees and instruments",
+      "from": 59,
+      "to": 60
+    },
+    {
+      "division": "suits",
+      "part": "Suits relating to immovable property",
+      "from": 61,
+      "to": 67
+    },
+    {
+      "division": "suits",
+      "part": "Suits relating to movable property",
+      "from": 68,
+      "to": 71
+    },
+    {
+      "division": "suits",
+      "part": "Suits relating to tort",
+      "from": 72,
+      "to": 91
+    },
+    {
+      "division": "suits",
+      "part": "Suits relating to trusts and trust property",
+      "from": 92,
+      "to": 96
+    },
+    {
+      "division": "suits",
+      "part": "Suits relating to miscellaneous matters",
+      "from": 97,
+      "to": 112
+    },
+    {
+      "division": "suits",
+      "part": "Suits for which there is no prescribed period",
+      "from": 113,
+      "to": 113
+    },
+    {
+      "division": "appeals",
+      "part": null,
+      "from": 114,
+      "to": 117
+    },
+    {
+      "division": "applications",
+      "part": "Applications in specified cases",
+      "from": 118,
+      "to": 136
+    },
+    {
+      "division": "applications",
+      "part": "Other application",
+      "from": 137,
+      "to": 137
+    }
+  ],
+  "amendments": [
+    {
+      "article": 98,
+      "notes": [
+        "Subs. by Act 52 of 1964, s. 3 and the Second Schedule, for \"an order under rule 63 or rule 103,\" (w.e.f. 29-12-1964)."
+      ]
+    },
+    {
+      "article": 127,
+      "notes": [
+        "Subs. by Act 104 of 1976, s. 98, for \"Thirty days\" (w.e.f. 9-9-1976)."
+      ]
+    },
+    {
+      "article": 136,
+      "notes": [
+        "Subs. by Act 53 of 1964, s. 3 and the Second Schedule, for \"Where\" (w.e.f. 12-12-1964.)"
+      ]
+    }
+  ]
+}

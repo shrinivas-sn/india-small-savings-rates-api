@@ -199,16 +199,6 @@
       "oneLiner": "Free, keyless REST API serving Indian railway station codes, names, zones, states, and coordinates."
     },
     {
-      "name": "India RBI Payment Operators API",
-      "portal": "https://india-rbi-payment-operators-api.vercel.app",
-      "oneLiner": "Free, keyless REST API for the 137 articles of India's Limitation Act, 1963, with search and a deadline estimate."
-    },
-    {
-      "name": "India RBI Policy Rates API",
-      "portal": "https://india-rbi-policy-rates-api.vercel.app",
-      "oneLiner": "Free, keyless REST API for RBI's repo rate, CRR, SLR and other policy rates on any date from 26/04/2008."
-    },
-    {
       "name": "India Road Accidents API",
       "portal": "https://india-road-accidents-api.vercel.app",
       "oneLiner": "Free, keyless REST API for road accidents, deaths and injuries in India by state, city, cause, month and time of day, from official MoRTH tables."

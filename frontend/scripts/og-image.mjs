@@ -24,7 +24,7 @@ const html = `<!doctype html>
         margin: 0;
         width: 1200px;
         height: 630px;
-        background: #1d4f91;
+        background: #1f6b3a;
         color: #fff;
         font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
         display: flex;
@@ -41,11 +41,11 @@ const html = `<!doctype html>
   <body>
     <div>
       <h1>India Small Savings Rates API</h1>
-      <p>The Schedule to the Limitation Act, 1963 as JSON: what each article covers, the period, and when time starts.</p>
+      <p>PPF, NSC, Sukanya Samriddhi and Post Office scheme rates as JSON, on the dates in RBI's table.</p>
       <p>Free, no key needed.</p>
     </div>
     <div class="footer">
-      <span>GET /v1/articles · /v1/search · /v1/deadline</span>
+      <span>GET /v1/schemes · /v1/rates/{scheme}</span>
       <span>india-small-savings-rates-api.vercel.app</span>
     </div>
   </body>

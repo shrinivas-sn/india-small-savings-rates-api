@@ -38,9 +38,7 @@ export default function AboutPage() {
           <h2>How the data is made</h2>
           <p>{about.howMade}</p>
           <p>
-            {'Source: '}
-            <a href={project.sourceUrl} target="_blank" rel="noopener noreferrer">{project.sourceName}</a>
-            {project.sourceLicense ? ` — ${project.sourceLicense}` : ''}
+            {`Source: ${project.sourceName}. ${project.sourceLicense ?? ''}`}
           </p>
           {Array.isArray(project.notProvided) && project.notProvided.length > 0 && (
             <>

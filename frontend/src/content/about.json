@@ -1,8 +1,8 @@
 {
-  "summary": "Why the India Small Savings Rates API exists: the Limitation Act Schedule as JSON, who built it, and how to report issues.",
-  "problem": "The periods of limitation sit in a table inside a PDF of the Limitation Act, 1963, with the period and its starting event in separate columns. Legal and case-management software has to retype that table before it can work out a date.",
-  "whyBuilt": "I built this API so each article, its period and the event that starts it can be fetched with one keyless request. Deadlines are estimates and are not legal advice.",
-  "audiences": ["Legal technology developers", "Law students", "Advocates and paralegals checking an article"],
-  "howMade": "The Schedule is parsed from the High Court of Tripura's PDF copy of the Act, a check of 116 entries against the printed pages found no difference, and our own plain-language note is added to every entry.",
-  "updated": "2026-12-26"
+  "summary": "Why the India Small Savings Rates API exists: RBI's table of scheme rates as JSON, who built it, and how to report issues.",
+  "problem": "The Reserve Bank of India prints small savings scheme rates as a wide table in its yearly Handbook of Statistics. An application that needs the rate of a scheme on a listed date has to read that page or retype the table.",
+  "whyBuilt": "I built this API so those rates can be fetched with one keyless request. A date the table does not give returns no rate.",
+  "audiences": ["Developers of savings and tax calculators", "Personal finance app developers", "Researchers and students"],
+  "howMade": "The rates are read from a saved copy of Table 108 of RBI's Handbook of Statistics, compared with that page at build time and served as stored JSON.",
+  "updated": "2026-12-27"
 }

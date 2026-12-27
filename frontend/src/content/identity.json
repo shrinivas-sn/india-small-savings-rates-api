@@ -56,20 +56,20 @@
     ]
   },
   "project": {
-    "slug": "india-limitation-periods",
+    "slug": "india-small-savings-rates",
     "name": "India Small Savings Rates API",
     "repo": "https://github.com/shrinivas-sn/india-small-savings-rates-api",
     "portal": "https://india-small-savings-rates-api.vercel.app",
-    "sourceName": "The Limitation Act, 1963, Schedule (High Court of Tripura copy)",
-    "sourceUrl": "https://www.thc.nic.in/Central%20Governmental%20Acts/Limitation%20Act,%202019.pdf",
-    "sourceLicense": "Act of Parliament, reproduced with original commentary under section 52(1)(q)(ii) of the Copyright Act, 1957.",
+    "sourceName": "Reserve Bank of India, Handbook of Statistics, Table 108: Small Savings Schemes (31/07/2026)",
+    "sourceUrl": "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=23933",
+    "sourceLicense": "RBI material, reproduced accurately with acknowledgement under the RBI website disclaimer",
     "notProvided": [
-      "The text of sections 1 to 32 of the Act (only the Schedule is served)",
-      "State amendments, including the Andhra Pradesh Land Titling Act, 2022 (repealed in 2024)",
-      "Periods set by special or local laws",
-      "Court holidays and vacations",
-      "Case law on when time starts",
-      "Verification against an official consolidated text for amendments after 2019 (none was found in web searches)"
+      "Rates for October to December 2026 (not in the table dated 31/07/2026)",
+      "Rates for any date other than the 11 in RBI's table, including the quarters between them",
+      "Rates before 1 April 2016",
+      "Compounding and interest payment frequency",
+      "Investment limits, maturity periods and tax deductions",
+      "National Savings Scheme 1992, NSC IX issue and Indira Vikas Patra (no rates in the table)"
     ]
   },
   "portfolio": [
@@ -144,6 +144,11 @@
       "oneLiner": "LGD India Administrative Hierarchy API - states, districts, sub-districts, blocks with official LGD codes"
     },
     {
+      "name": "India Limitation Periods API",
+      "portal": "https://india-limitation-periods-api.vercel.app",
+      "oneLiner": "Free, keyless REST API for the 137 articles of India's Limitation Act, 1963, with search and a deadline estimate."
+    },
+    {
       "name": "India Major Ports Cargo API",
       "portal": "https://india-major-ports-cargo-api.vercel.app",
       "oneLiner": "Free, keyless REST API for annual cargo traffic, vessel turnaround time, pre-berthing detention, and workforce across India's 12 major ports from official…"
@@ -192,6 +197,16 @@
       "name": "India Railway Station Directory API",
       "portal": "https://india-railway-stations-api.vercel.app",
       "oneLiner": "Free, keyless REST API serving Indian railway station codes, names, zones, states, and coordinates."
+    },
+    {
+      "name": "India RBI Payment Operators API",
+      "portal": "https://india-rbi-payment-operators-api.vercel.app",
+      "oneLiner": "Free, keyless REST API for the 137 articles of India's Limitation Act, 1963, with search and a deadline estimate."
+    },
+    {
+      "name": "India RBI Policy Rates API",
+      "portal": "https://india-rbi-policy-rates-api.vercel.app",
+      "oneLiner": "Free, keyless REST API for RBI's repo rate, CRR, SLR and other policy rates on any date from 26/04/2008."
     },
     {
       "name": "India Road Accidents API",

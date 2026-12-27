@@ -6,7 +6,7 @@ export default function GuidesPage() {
     <div className="wrap section">
       <div>
         <h1>Guides</h1>
-        <p>Short answers about counting time under the Limitation Act, 1963, each with a request you can run.</p>
+        <p>Short answers about small savings scheme rates, each with a request you can run.</p>
       </div>
       {GUIDES.map((g) => (
         <article key={g.id} className="guide-item">

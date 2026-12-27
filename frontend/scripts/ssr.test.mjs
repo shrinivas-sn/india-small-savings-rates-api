@@ -10,8 +10,8 @@ const FRONTEND = join(dirname(fileURLToPath(import.meta.url)), '..');
 test('SSR renders key routes with real content and compact footer', async () => {
   const { render } = await import(pathToFileURL(join(FRONTEND, 'dist-ssr', 'entry-server.js')).href);
   const home = render('/', 'https://india-small-savings-rates-api.vercel.app');
-  assert.ok(home.includes('Estimate a last date'));
-  assert.ok(home.includes('116(a)') && home.includes('Ninety days'));
+  assert.ok(home.includes('Look up a rate'));
+  assert.ok(home.includes('Public Provident Fund 1968') && home.includes('1 July 2026'));
   assert.ok(!home.includes('/openapi.json'));
   assert.ok(!home.includes('/llms.txt'));
 
@@ -20,8 +20,11 @@ test('SSR renders key routes with real content and compact footer', async () => 
   assert.ok(about.includes('contact@shrinivasn.com'));
 
   const status = render('/status', 'https://india-small-savings-rates-api.vercel.app');
-  assert.ok(status.includes('Act 104 of 1976'));
-  assert.ok(status.includes('Suits relating to tort'));
+  assert.ok(status.includes('time-deposit-5y'));
+  assert.ok(status.includes('October to December 2026'));
+  for (const route of ['/', '/status', '/about', '/docs']) {
+    assert.ok(!/href="[^"]*rbi\.org/.test(render(route, 'https://india-small-savings-rates-api.vercel.app')), `${route} must not link to RBI`);
+  }
 });
 
 test('about.json summary obeys length rules', () => {

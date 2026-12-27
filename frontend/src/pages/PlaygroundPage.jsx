@@ -3,17 +3,17 @@ import CodeSnippet from '../components/CodeSnippet';
 import JsonViewer from '../components/JsonViewer';
 
 const PRESETS = [
-  ['Deadline, article 54', '/v1/deadline?article=54&start=2025-03-10'],
-  ['Civil appeal to High Court', '/v1/deadline?article=116&sub=a&start=2025-01-01'],
-  ['Search: money lent', '/v1/search?q=money+lent'],
-  ['Article 65', '/v1/articles/65'],
-  ['All appeals', '/v1/articles?division=appeals'],
+  ['PPF on 1 July 2026', '/v1/rates/ppf?on=2026-07-01'],
+  ['A date not in the table', '/v1/rates/ppf?on=2022-01-01'],
+  ['Sukanya Samriddhi history', '/v1/rates/ssy'],
+  ['5-year time deposit', '/v1/rates/time-deposit-5y'],
+  ['All schemes', '/v1/schemes'],
   ['Source and caveats', '/v1/meta'],
 ];
 
 export default function PlaygroundPage({ origin }) {
-  const [path, setPath] = useState('/v1/search?q=specific+performance');
-  const [lastPath, setLastPath] = useState('/v1/search?q=specific+performance');
+  const [path, setPath] = useState('/v1/rates/ppf');
+  const [lastPath, setLastPath] = useState('/v1/rates/ppf');
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(null);
   const [response, setResponse] = useState(null);

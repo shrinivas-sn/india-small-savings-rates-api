@@ -1,7 +1,7 @@
 /* Shared portal layout. Only --main and --main-dark differ between the sibling sites. */
 :root {
-  --main: #1d4f91;
-  --main-dark: #163c6e;
+  --main: #1f6b3a;
+  --main-dark: #16502b;
 
   --ink: #1f2328;
   --muted: #57606a;
@@ -263,3 +263,8 @@ code { font-family: var(--mono); font-size: 0.9em; }
 .about-updated { margin: var(--gap) 0 0; }
 .plain { margin: 0 0 0.75rem; padding-left: 1.25rem; }
 .plain li { margin-bottom: 0.25rem; }
+
+/* Rate history: the scheme column stays in view while the dates scroll */
+.rate-grid .data-table th:first-child { position: sticky; left: 0; background: #fff; padding-right: 0.75rem; }
+.rate-grid .data-table tbody th { min-width: 9rem; max-width: 14rem; white-space: normal; }
+.rate-grid .data-table tbody tr:hover th { background: var(--fill); }

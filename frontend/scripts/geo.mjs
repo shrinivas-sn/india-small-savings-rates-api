@@ -13,7 +13,7 @@ export function buildLlmsTxt(siteUrl) {
   const lines = [
     `# ${SITE_NAME}`,
     '',
-    `> Free, keyless JSON REST API for the 137 articles of the Schedule to India's Limitation Act, 1963, with search and a deadline estimate. Not legal advice.`,
+    `> Free, keyless JSON REST API for India's small savings scheme rates (PPF, NSC, SSY, SCSS, KVP and Post Office deposits) on the selected dates in RBI's Handbook table. Not every quarter.`,
     '',
     `Base URL: ${siteUrl}`,
     `Attribution: ${ATTRIBUTION}`,
@@ -74,7 +74,7 @@ export function buildOpenApiSpec(siteUrl) {
     info: {
       title: SITE_NAME,
       version: '1.0.0',
-      description: "Keyless REST API over the Schedule to the Limitation Act, 1963. Not legal advice.",
+      description: "Keyless REST API over RBI's table of small savings scheme rates on selected dates. Not financial advice.",
       contact: {
         name: IDENTITY.person.name,
         url: `${siteUrl}/about#contact`,

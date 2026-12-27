@@ -25,3 +25,8 @@
 - Done: `backend/test/api.test.js` (every example answer and error row in the plan).
 - Output: `npm test` -> tests 19, pass 19, fail 0
 - Next: pages
+
+## Step 5: pages
+- Done: home (lookup and the full rate grid), docs, playground, status, about, three guides, favicon, share image, api.json, README. Every guide sample was run against the local API on port 4108.
+- Output: `npm --prefix frontend test` -> pass 2, fail 0; build -> "Prerendered 9 routes + 404.html"; `manifest.js validate` -> valid
+- Next: checks

@@ -1,22 +1,22 @@
 {
   "manifest_version": 1,
-  "slug": "india-limitation-periods",
+  "slug": "india-small-savings-rates",
   "name": "India Small Savings Rates API",
-  "one_liner": "Free, keyless REST API for the 137 articles of India's Limitation Act, 1963, with search and a deadline estimate.",
-  "category": "Government",
+  "one_liner": "Free, keyless REST API for India's small savings scheme rates on the dates in RBI's Handbook table",
+  "category": "Finance",
   "repo": "https://github.com/shrinivas-sn/india-small-savings-rates-api",
   "source": {
-    "name": "The Limitation Act, 1963, Schedule (High Court of Tripura copy)",
-    "url": "https://www.thc.nic.in/Central%20Governmental%20Acts/Limitation%20Act,%202019.pdf",
-    "license": "Act of Parliament, reproduced with original commentary under section 52(1)(q)(ii) of the Copyright Act, 1957."
+    "name": "Reserve Bank of India, Handbook of Statistics, Table 108: Small Savings Schemes (31/07/2026)",
+    "url": "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=23933",
+    "license": "RBI material, reproduced accurately with acknowledgement under the RBI website disclaimer"
   },
   "not_provided": [
-    "The text of sections 1 to 32 of the Act (only the Schedule is served)",
-    "State amendments, including the Andhra Pradesh Land Titling Act, 2022 (repealed in 2024)",
-    "Periods set by special or local laws",
-    "Court holidays and vacations",
-    "Case law on when time starts",
-    "Verification against an official consolidated text for amendments after 2019 (none was found in web searches)"
+    "Rates for October to December 2026 (not in the table dated 31/07/2026)",
+    "Rates for any date other than the 11 in RBI's table, including the quarters between them",
+    "Rates before 1 April 2016",
+    "Compounding and interest payment frequency",
+    "Investment limits, maturity periods and tax deductions",
+    "National Savings Scheme 1992, NSC IX issue and Indira Vikas Patra (no rates in the table)"
   ],
   "stack": { "runtime": "node22", "backend": "express5", "frontend": "react18-vite5", "storage": "committed-json" },
   "deploy": {
@@ -32,23 +32,22 @@
     { "path": "/guides", "base": "portal", "kind": "page" },
     { "path": "/status", "base": "portal", "kind": "page" },
     { "path": "/about", "base": "portal", "kind": "page" },
-    { "path": "/v1/articles", "base": "api", "kind": "api" },
-    { "path": "/v1/articles/116", "base": "api", "kind": "api" },
-    { "path": "/v1/search?q=money+lent", "base": "api", "kind": "api" },
-    { "path": "/v1/deadline?article=54&start=2025-03-10", "base": "api", "kind": "api" },
+    { "path": "/v1/schemes", "base": "api", "kind": "api" },
+    { "path": "/v1/rates/ppf", "base": "api", "kind": "api" },
+    { "path": "/v1/rates/ppf?on=2026-07-01", "base": "api", "kind": "api" },
     { "path": "/v1/meta", "base": "api", "kind": "api" },
     { "path": "/health", "base": "api", "kind": "api" }
   ],
   "submission": {
-    "terms": ["limitation act", "limitation period", "Indian law", "legal deadline"],
+    "terms": ["small savings", "PPF interest rate", "NSC interest rate", "Sukanya Samriddhi"],
     "targets": [
       {
         "repo": "public-apis/public-apis",
         "row": {
-          "title": "India Limitation Periods",
+          "title": "India Small Savings Rates",
           "url": "https://india-small-savings-rates-api.vercel.app/docs",
-          "description": "Periods and start events from the Schedule to India's Limitation Act, 1963",
-          "category": "Government",
+          "description": "PPF, NSC, SSY and post office scheme rates on dates listed by RBI",
+          "category": "Finance",
           "auth": "No",
           "https": "Yes",
           "cors": "Yes"

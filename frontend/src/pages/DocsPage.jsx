@@ -12,7 +12,7 @@ export default function DocsPage({ origin }) {
           on each server instance.
         </p>
         <p>
-          Success responses wrap rows in <code>{'{ "success": true, "data": [...], "meta": { "count": N, ... } }'}</code>.
+          Success responses look like <code>{'{ "success": true, "data": ..., "meta": { "count": N, ... } }'}</code>.
           Error responses return <code>{'{ "success": false, "error": { "code": "...", "message": "..." } }'}</code>.
         </p>
       </div>

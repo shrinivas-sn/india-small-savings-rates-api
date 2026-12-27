@@ -78,7 +78,7 @@ export default function HomePage({ origin }) {
       <section className="section">
         <div className="wrap">
           <h2>Rates on every date in the table</h2>
-          <p>Per cent per annum. Each column is a date RBI lists; rates between two columns are not known from this table.</p>
+          <p>Per cent per annum, newest date first. Each column is a date RBI lists; rates between two columns are not known from this table.</p>
           <RateGrid schemes={schemes} dates={dates} />
           <p className="small muted">{meta.attribution}. * Pertains to Kisan Vikas Patra 2014.</p>
         </div>

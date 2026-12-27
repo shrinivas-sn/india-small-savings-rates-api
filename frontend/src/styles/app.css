@@ -267,4 +267,5 @@ code { font-family: var(--mono); font-size: 0.9em; }
 /* Rate history: the scheme column stays in view while the dates scroll */
 .rate-grid .data-table th:first-child { position: sticky; left: 0; background: #fff; padding-right: 0.75rem; }
 .rate-grid .data-table tbody th { min-width: 9rem; max-width: 14rem; white-space: normal; }
+.rate-grid .data-table :is(th, td).num { padding-left: 0.25rem; padding-right: 0.5rem; }
 .rate-grid .data-table tbody tr:hover th { background: var(--fill); }

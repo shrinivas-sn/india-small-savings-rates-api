@@ -8,7 +8,7 @@ export default function StatusPage() {
       <div>
         <h1>Status &amp; coverage</h1>
         <p>
-          {meta.counts.schemes} schemes on {meta.counts.dates} dates, {meta.counts.rates} rates. Read on{' '}
+          {meta.counts.schemes} schemes on {meta.counts.dates} dates, {meta.counts.rates} rates. The latest column is the rate on {longDate(dates.at(-1))}. Read on{' '}
           <strong>{longDate(meta.latest_fetched_at)}</strong> from {meta.source_name}.
         </p>
       </div>
@@ -18,13 +18,13 @@ export default function StatusPage() {
             <tr>
               <th scope="col">Id</th>
               <th scope="col">Name as RBI prints it</th>
-              <th scope="col" className="num">Latest in the table</th>
+              <th scope="col" className="num">Latest</th>
             </tr>
           </thead>
           <tbody>
             {schemes.map((s) => (
               <tr key={s.id}>
-                <td><code>{s.id}</code></td>
+                <td className="nowrap"><code>{s.id}</code></td>
                 <td>{s.name}</td>
                 <td className="num">{s.rates.at(-1).rate}</td>
               </tr>

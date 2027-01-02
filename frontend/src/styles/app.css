@@ -269,3 +269,5 @@ code { font-family: var(--mono); font-size: 0.9em; }
 .rate-grid .data-table tbody th { min-width: 9rem; max-width: 14rem; white-space: normal; }
 .rate-grid .data-table :is(th, td).num { padding-left: 0.25rem; padding-right: 0.5rem; }
 .rate-grid .data-table tbody tr:hover th { background: var(--fill); }
+
+.related-apis { box-sizing: border-box; width: 100%; max-width: 1008px; margin-inline: auto; padding: 1rem 1rem 1.5rem; }
